@@ -18,7 +18,7 @@ function App() {
     fetch(`${API_URL}/products`)
       .then((response) => response.json())
       .then((data) => setProducts(data));
-  });
+  }, []);
 
   return (
     <>
